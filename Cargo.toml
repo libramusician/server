@@ -1,0 +1,12 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum      = "0.7"
+tokio     = { version = "1", features = ["full"] }
+serde     = { version = "1", features = ["derive"] }
+sqlx = {version = "0.8.6", features = ["sqlite", "runtime-tokio", "macros"] }
+log = "0.4.28"
+serde_json = "1.0.145"
